@@ -1,0 +1,125 @@
+html, body { margin: 0; padding: 0; }
+* { box-sizing: border-box; }
+
+#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+	float: left;
+	width: 10%;
+	height: 150px;
+	transition: background-size 0.3s ease-in-out;
+	cursor: pointer;
+}
+.cover:hover {
+	background-size: 110% 110%;
+}
+
+#L1 #title { width: 40%; }
+
+.remove { background-image: url("IMG/remove.png"); }
+.picwish{ background-image: url("IMG/picwish.png"); }
+.tinypng { background-image: url("IMG/tinypng.JPG"); }
+.rachid { background-image: url("IMG/rachid.gif");  background-size: 100% 100%; }
+.bith { background-image: url("IMG/bith.png"); }
+.clipdrop { background-image: url("IMG/clipdrop.png"); }
+.y2mate { background-image: url("IMG/y2mate.jpg"); }
+
+
+
+
+.FBLibary { background-image: url("IMG/FBLibary.jpg"); }
+.alrab7on{ background-image: url("IMG/alrab7on.PNG"); }
+.adstiktok { background-image: url("IMG/adstiktok.jpg"); }
+.youcanshop { background-image: url("IMG/youcanshop.png"); }
+.google { background-image: url("IMG/google.jpg"); }
+.gmail { background-image: url("IMG/gmail.png"); }
+.facebook { background-image: url("IMG/facebook.png"); }
+.instagram { background-image: url("IMG/instagram.png"); }
+.businesstiktok { background-image: url("IMG/businesstiktok.JFIF"); }
+.oxolo { background-image: url("IMG/oxolo.JFIF"); }
+.telegram { background-image: url("IMG/telegram.png"); }
+
+
+
+.capcut { background-image: url("IMG/capcut.png"); }
+.sharedrop { background-image: url("IMG/sharedrop.PNG"); }
+.mohmal { background-image: url("IMG/mohmal.JPEG"); }
+.whatsapp { background-image: url("IMG/whatsapp.jpg"); }
+.youtube { background-image: url("IMG/youtube.png"); }
+.nextacademy { background-image: url("IMG/nextacademy.png"); }
+.pebblely { background-image: url("IMG/pebblely.PNG"); }
+.bitly { background-image: url("IMG/bitly.png"); }
+.bardgoogle { background-image: url("IMG/bardgoogle.JFIF"); }
+
+.ilovepdf { background-image: url("IMG/ilovepdf.png"); }
+.surgeIA { background-image: url("IMG/surgeIA.png"); }
+.youcanshop { background-image: url("IMG/youcanshop.png"); }
+.adcreative { background-image: url("IMG/adcreative.png"); }
+.namelix { background-image: url("IMG/namelix.PNG"); }
+.aititto { background-image: url("IMG/aititto.PNG"); }
+.tiktok { background-image: url("IMG/tiktok.PNG"); }
+.marocaffiliat { background-image: url("IMG/marocaffiliat.PNG"); }
+.lineexpress { background-image: url("IMG/lineexpress.png"); }
+.coliyat { background-image: url("IMG/coliyat.PNG"); }
+.katteb { background-image: url("IMG/katteb.png"); }
+
+.reverso { background-image: url("IMG/reverso.jpg"); }
+.deepl { background-image: url("IMG/deepl.png"); }
+.chatgpt { background-image: url("IMG/chatgpt.jpg"); }
+.formations { background-image: url("IMG/formations.jpg"); }
+.Canva { background-image: url("IMG/Canva.png"); }
+.dreamstudio { background-image: url("IMG/dreamstudio.png"); }
+.bichka { background-image: url("IMG/bichka.png"); }
+.elevenlabs { background-image: url("IMG/elevenlabs.png"); }
+.vocalremover { background-image: url("IMG/vocalremover.JFIF"); }
+.looka { background-image: url("IMG/looka.png"); }
+
+
+.playground { background-image: url("IMG/playground.jpg"); }
+.filecr { background-image: url("IMG/filecr.png"); }
+.hocoos{ background-image: url("IMG/hocoos.JFIF"); }
+.rachid { background-image: url("IMG/rachid.gif");  background-size: 100% 100%; }
+.copyai { background-image: url("IMG/copyai.JPG"); }
+.nichescraper { background-image: url("IMG/nichescraper.JFIF"); }
+.brandcrowd { background-image: url("IMG/brandcrowd.png"); }
+
+
+
+
+.cover { background-size: 100% 100%; }
+
+
+@media only screen and ( max-width : 320px ){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 33.3333%;
+		height: 90px;
+	}
+	
+	#L1 #title { width: 100%; }
+}
+
+@media only screen and ( min-width : 321px) and (max-width : 480px ){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 33.3333%;
+		height: 140px;
+	}
+	
+	#L1 #title { width: 100%; }
+}
+
+@media only screen and ( min-width : 481px) and (max-width : 800px ){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 33.3333%;
+		height: 210px;
+	}
+	
+	#L1 #title { width: 100%; }
+}
+
+@media only screen and ( min-width : 801px){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 10%;
+		height: 150px;
+	}
+	
+	#L1 #title { width: 40%; }
+}
+
